@@ -1,111 +1,63 @@
-<div align="center">
+# `> MESOTRON FORGE`
 
-# `> MESOTRON FORGE // SYSTEM ONLINE`
+Open Source Studio • Forging polyglot platforms in Elixir • Go • Python • Rust <!--**[mesotron.dev](https://mesotron.dev)** -->
 
-<img src="https://img.shields.io/badge/SYSTEM_STATUS-40%25_OPERATIONAL-yellowgreen?style=for-the-badge&color=0f3d0f&labelColor=black" />
-<img src="https://img.shields.io/badge/MODE-FOUNDATION_BUILD-blue?style=for-the-badge&color=005cc5&labelColor=black" />
-
-### Open Source Studio • Systems in Python • Rust • Elixir • Go
-
-<strong>[ ENTER DOSSIER → <a href="https://mesotron.dev">mesotron.dev</a> ] (loading…)</strong>
-
-</div>
+[Elixir](#elixir) • [Go](#go) • [Python](#python) • [Rust](#rust) • [Log](#log)
 
 ---
+
 ## `> manifest --list`
-
-| Python                                   | Elixir                                    | Rust                               |
-|------------------------------------------|-------------------------------------------|------------------------------------|
-| **[taph](https://github.com/mesotron-dev/taph)** <br>Immutable object primitives & atomic types. A thread-safe bedrock. (v0.2.1) | **[dist_guard](https://github.com/mesotron-dev/dist-guard)**<br>Zero-trust mTLS for Elixir/OTP: private CA + one-command release setup (pre-alpha) | ⚡ **[quaestor](https://github.com/mesotron-dev/quaestor)**<br>High-performance filesystem audit suite — Rayon scanner + static reports + Axum server (pre-alpha) | 
-| **[faultrig](https://github.com/mesotron-dev/faultrig)** <br>Robust detailed package exception engine. | **[otp_pki](https://github.com/mesotron-dev/otp-pki)**<br>Ergonomic Elixir wrapper for Erlang :public_key raw records + high-level API (pre-alpha) | **[litestash-rs](https://github.com/mesotron-dev/litestash-rs)**<br>Planned Rust port |
-| **[pkgrig](https://github.com/mesotron-dev/pkgrig)**<br>Production Python scaffolding (pre-alpha) | **[xuap](https://github.com/mesotron-dev/xuap)**<br>Blazing-fast uap-core compliant User-Agent parser for Elixir (pre-alpha) | —                                  |
-| **[devrig](https://github.com/mesotron-dev/devrig)**<br>Unified dev/build rig: lint → test → Nuitka binary → secure Chainguard containers (pre-alpha) | **[litestash_ex](https://github.com/mesotron-dev/litestash_ex)**<br>Planned Elixir port | —                                  |
-| **[forgeconf](https://github.com/mesotron-dev/forgeconf)**<br>Typed, cloud-native config with .env.toml schema & Secret Manager deploy (pre-alpha) | —                                   | —                                  |
-| **[quarryforge](https://github.com/mesotron-dev/quarryforge)**<br>Lossless Fossil SCM → GitHub migration with full history & author mapping | —                                  | —                                  | 
-| **[litestash-engine](https://github.com/mesotron-dev/litestash-engine)**<br>Core engine extracted from legacy Litestash | —                                  | —                                  | 
-| **[litestash](https://github.com/mesotron-dev/litestash)**<br>High-performance sharded SQLite KV store: typed, beta 0.5 → major refactor in progress | —                                  | —                                  | 
-
----
-
-## `> log --status`
-
-### Python 
-
----
-
-0. **Primitives**
-    * `taph` updated.
-1. **Toolchain**
-    * `litestash` refactor engaged (taph replace enums).
-    * `devrig` & `forgeconf` queued.
 
 ### Elixir
 
----
+| Package | Description |
+| :--- | :--- |
+| **[dist-guard](https://github.com/mesotron-dev/dist-guard)** | BEAM mTLS cluster security toolkit for Elixir/Erlang node distribution |
+| **[otp-pki](https://github.com/mesotron-dev/otp-pki)** | Elixir bridge for Erlang `:public_key` ASN.1 records |
+| **[xuap](https://github.com/mesotron-dev/xuap)** | Compile-time `uap-core` User-Agent parser for Erlang/OTP |
 
-0. **Primitives**
-    * `otp_pki` 75% complete. Queued after `forgeconf`.
-1. **Toolchain**
-    * `dist_guard` 80% complete. Queued after `forgeconf`. 
-    * `xuap` Queued after `dist_guard`
+### Go
 
----
+| Package | Description |
+| :--- | :--- |
+| **[cippus](https://github.com/mesotron-dev/cippus)** | Fossil-backed Markdown vault, session archive, and Vim9 workbench |
+| **[fslrig](https://github.com/mesotron-dev/fslrig)** | Fossil SCM initializer, settings hygiene, and out-of-tree Git export runner |
+| **[gaugerig](https://github.com/mesotron-dev/gaugerig)** | Streaming SSR persona critique and calibrated ordinal evaluation pipeline |
+| **[hookforge](https://github.com/mesotron-dev/hookforge)** | Stateless, fail-closed HTTP/2 HMAC webhook sentry |
+| **[likert](https://github.com/mesotron-dev/likert)** | SSR 5-point ordinal Likert PMF and Kolmogorov-Smirnov library |
+| **[litestash](https://github.com/mesotron-dev/litestash)** | Pure-Go sharded SQLite key-value store, CLI, web inspector, and MCP server |
+| **[mkctx](https://github.com/mesotron-dev/mkctx)** | Fossil/Git-aware UTF-8 source context bundler for LLM workflows |
+| **[tomlrig](https://github.com/mesotron-dev/tomlrig)** | Strict TOML v1.0.0 subset parser for Go 1.27+ with typed accessors and exhaustive key/table checking |
 
-## `> tech-note -f TN-2026-002.taph --detail roadmap`
+### Python
 
-> **Status Bulletin:** With absolute 100% statement and branch coverage verified across taph testing matrices, the core structural primitives are officially frozen. Focus now shifts from mechanism design to rigorous system integration, protocol edge-case compliance, and long-term memory profiling.
+| Package | Description |
+| :--- | :--- |
+| **[devrig](https://github.com/mesotron-dev/devrig)** | Unified CLI runner for linting, type checking, testing, coverage, benchmarks, and container builds |
+| **[faultrig](https://github.com/mesotron-dev/faultrig)** | Structured package exception toolkit |
+| **[forgeconf](https://github.com/mesotron-dev/forgeconf)** | Typed configuration bridging `.env.toml` and GCP Secret Manager |
+| **[litestash-py](https://github.com/mesotron-dev/litestash-py)** | Python client and pure-Python `sqlite3` backend for `LiteStash` |
+| **[pkgrig](https://github.com/mesotron-dev/pkgrig)** | Python package and distroless `Containerfile` scaffolder |
+| **[quarryforge](https://github.com/mesotron-dev/quarryforge)** | Deterministic Fossil commit-author replay and export sanitizer |
+| **[taph](https://github.com/mesotron-dev/taph)** | Structural immutability primitives with deterministic content hashes (`Record`, `Manifest`, `FrozenDict`) |
+| **[velites](https://github.com/mesotron-dev/velites)** | Local-first AI and RAG workbench |
 
-```
-                  [ 0.2.x STABILITY FREEZE ]
-                              │
-                              ▼
-                 [ v1.0 SPRINT PLANNING ]
-                              │
-       ┌──────────────────────┼──────────────────────┐
-       ▼                      ▼                      ▼
-[ SYSTEM HARDENING ]   [ CONCURRENCY & MEM ]   [ TESTING METRICS ]
- - Serialization        - Thread Safety         - Matrix Coverage
- - Cycle Detection      - GC Isolation          - Perf Benchmarking
- - Deepcopy Safety      - Benchmark Verification - Real-World Proofing
+### Rust
 
-```
-
----
-
-## Milestone 1.0.0: Integration & Performance
-
-Achieving a production-grade `1.0.0` release requires hardening the structural boundaries against real-world integration vectors (distributed computing, heavy garbage collection pressure, and serialization boundaries).
-
-### 1. Serialization & Lifecycle Hardening
-
-* **Deep Copy Stability:** Validate that multi-layered nested structures containing mixed `Record`, `Manifest`, and `FrozenDict` nodes cleanly propagate memory references without altering internal cryptographic tracking digests.
-
-
-* **Pickle Interoperability:** Define native compliance hooks for Python's `pickle` serialization pipeline, explicitly safeguarding state restoration via `__getstate__` and `__setstate__` schemas.
-* **Structural Cycle Safety:** Strengthen recursive evaluation pipelines to guarantee that cyclic self-referential graph layers trigger immediate, noisy termination via `ImmutableError` rather than exhausting the machine stack.
-
-
-
-### 2. Standard Protocol Compliance
-
-* **Mapping Mutation Defenses:** Ensure standard library binary operators (such as dictionary unions via `|` and `|=`) respect type boundary invariants by returning fresh instances and cleanly rejecting mutating lookups.
-
-
-* **Zero-Allocation Reversed Iteration:** Implement custom `__reversed__` operators on `FrozenDict` to directly yield indices backward from the pre-sorted internal `_keys_` array, avoiding extra allocation loops entirely.
-
-
-
-### 3. Concurrency, Memory & GC Optimization
-
-**Metaclass Concurrency:** Verify thread-safety profiles across the core metaclass compilation loops to ensure race-free class creation inside distributed runtime run loops.
-
-
-* **CPython GC Exemption:** Research options for registering fully static Taph components as untracked cycles inside the CPython Garbage Collector, lowering evaluation overhead for massive, long-lived data caches.
-* **Footprint Benchmarking:** Generate strict bytes-per-entry diagnostic metrics verifying the structural efficiency of the layout footprint against other common Python containers.
+| Package | Description |
+| :--- | :--- |
+| **[litestash-engine](https://github.com/mesotron-dev/litestash-engine)** | Core Rust storage engine for `LiteStash` (serves Python, Elixir, and Rust) |
+| **[litestash-rs](https://github.com/mesotron-dev/litestash-rs)** | Idiomatic Rust client for `LiteStash`, built on `litestash-engine` |
+| **[quaestor](https://github.com/mesotron-dev/quaestor)** | Concurrent filesystem audit suite |
 
 ---
 
-<div align="center">
-  <sub><strong>Origin:</strong> <a href="https://github.com/mesotron-dev/litestash">LiteStash</a> • <strong>Philosophy:</strong> A Pragmatic Modernist Approach to Software Engineering.
-</sub>
-</div>
+## `> log`
+
+<a id="log"></a>
+
+| **loading...**
+
+---
+
+`dev@mesotron.dev` • `packages@mesotron.dev` • `security@mesotron.dev`
