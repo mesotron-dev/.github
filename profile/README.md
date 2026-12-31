@@ -57,6 +57,10 @@ Open Source Studio • Forging polyglot platforms in Elixir • Go • Python �
 
 <a id="log"></a>
 
+**[tomlrig](https://github.com/mesotron-dev/tomlrig) v0.1.0 26.12.26**
+
+Refactored for idiomatic effective go and toml rig semantics and use. v0.3.0 introduces full lifecycle management with scan, format, and convert planned.
+
 **[asv-fossil](https://github.com/mesotron-dev/asv-fossil) 0.1.0 26.12.31** 
 
 Fully tested and ready to use asv plugin for fossil support.
