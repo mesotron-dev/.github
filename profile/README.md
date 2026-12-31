@@ -33,6 +33,7 @@ Open Source Studio • Forging polyglot platforms in Elixir • Go • Python �
 
 | Package | Description |
 | :--- | :--- |
+| **[asv-fossil](https://github.com/mesotron-dev/asv-fossil)** | An asv plugin for local fossil repo support |
 | **[devrig](https://github.com/mesotron-dev/devrig)** | Unified CLI runner for linting, type checking, testing, coverage, benchmarks, and container builds |
 | **[faultrig](https://github.com/mesotron-dev/faultrig)** | Structured package exception toolkit |
 | **[forgeconf](https://github.com/mesotron-dev/forgeconf)** | Typed configuration bridging `.env.toml` and GCP Secret Manager |
@@ -52,11 +53,18 @@ Open Source Studio • Forging polyglot platforms in Elixir • Go • Python �
 
 ---
 
-## `> log`
+## `> log --latest`
 
 <a id="log"></a>
 
-| **loading...**
+**[asv-fossil](https://github.com/mesotron-dev/asv-fossil) 0.1.0 26.12.31** 
+
+Fully tested and ready to use asv plugin for fossil support.
+
+
+**[tomlrig](https://github.com/mesotron-dev/tomlrig) v0.1.0 26.12.26** 
+
+Initial release of tomlrig with basic functionality. 
 
 ---
 
