@@ -61,7 +61,7 @@ Open Source Studio • Forging polyglot platforms in Elixir • Go • Python �
 
 The first release of DistGuard is a default distribution lockdown for standalone nodes. The next two releases planned include incremental options for secure distribution management.
 
-**[tomlrig](https://github.com/mesotron-dev/tomlrig) v0.1.0 26.12.31**
+**[tomlrig](https://github.com/mesotron-dev/tomlrig) v0.2.0 26.12.31**
 
 Refactored for idiomatic effective go and toml rig semantics and use. v0.3.0 introduces full lifecycle management with scan, format, and convert planned.
 
